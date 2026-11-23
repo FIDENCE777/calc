@@ -30,6 +30,7 @@ const showResult = () => {
     result.textContent = hariu;
     action = null;
     firstNumber = hariu;
+    secondNumber = 0;
   } else if (action === "urjih") {
     hariu = firstNumber * secondNumber;
     result.textContent = hariu;

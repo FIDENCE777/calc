@@ -3,35 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title> src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title> <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
 <link rel="stylesheet" href="calc.css">
 </head>
-    <div class="out">
-      <div class="" id="result"></div>
-      <div>
-        <button onclick="getAction('nemeh')">Nemeh</button>
-        <button onclick="getAction('hasah')">Hasah</button>
-        <button onclick="getAction('urjih')">Urjih</button>
-        <button onclick="getAction('huvaah')">Huvaah</button>
+<div class="min-h-screen bg-[#100E19] flex items-center justify-center">
+<div class="calculator bg-[#1E1B2E] p-6 rounded-3xl shadow-2xl w-[350px] border border-white/10">
+      <div class="w-full h-24 bg-[#302B43] rounded-2xl mb-5 p-4 text-white text-3xl text-right flex items-center justify-end" id="result"></div>
+      <div class="flex justify-between mt-4 gap-3">
+         <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(7)">7</button>
+        <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(8)">8</button>
+        <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(9)">9</button>
+        <button class="bg-violet-600 text-white text-xl font-bold rounded-xl p-4 hover:bg-violet-500 active:scale-95 transition-all" onclick="getAction('huvaah')">÷</button>
         </div>
-        <div>
-        <button onclick="showResult()">hariu</button>
-        <button onclick="allclear()">ac</button>
-        <button id="getNumber" onclick="getNumber(1)">1</button>
-        <button onclick="getNumber(2)">2</button>
-        <button onclick="getNumber(3)">3</button>
+        <div class="flex justify-between mt-4 gap-3">
+         <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(4)">4</button>
+        <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(5)">5</button>
+        <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(6)">6</button>
+        <button class="bg-violet-600 text-white text-xl font-bold rounded-xl p-4 hover:bg-violet-500 active:scale-95 transition-all" onclick="getAction('urjih')">x</button>
         </div>
-        <div>
-        <button onclick="getNumber(4)">4</button>
-        <button onclick="getNumber(5)">5</button>
-        <button onclick="getNumber(6)">6</button>
-        <button onclick="getNumber(7)">7</button>
-        </div>
-        <button onclick="getNumber(8)">8</button>
-        <button onclick="getNumber(9)">9</button>
-        <button onclick="getNumber(0)">0</button>
+        <div class="flex justify-between mt-4 gap-3">
+         <button  class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" id="getNumber" onclick="getNumber(1)">1</button>
+        <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(2)">2</button>
+        <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(3)">3</button>
+                <button class="bg-violet-600 text-white text-xl font-bold rounded-xl p-4 hover:bg-violet-500 active:scale-95 transition-all" onclick="getAction('hasah')">-</button>
+                </div>
+                <div class="flex justify-between mt-4 gap-3">
+             <button class="bg-[#403956] text-purple-300 font-bold rounded-xl p-4 hover:bg-[#55496F] transition-all" onclick="allclear()">AC</button> 
+               <button class="bg-[#302E42] text-white text-xl font-semibold rounded-xl p-4 hover:brightness-125 active:scale-95 transition-all duration-200 cursor-pointer" onclick="getNumber(0)">0</button>
+        <button class="w-full bg-violet-600 text-white text-xl font-bold rounded-xl p-4 hover:bg-violet-500 active:scale-95 transition-all" onclick="getAction('nemeh')">+</button>
+        <button class="bg-violet-600 text-white font-bold rounded-xl p-4 hover:bg-violet-500 active:scale-95 transition-all" onclick="showResult()">=</button>
+        
       </div>
+      </div>
+       
       <script src="/main.js"></script>
+      
+      </div>
     </div>
   </body>
 </html>
